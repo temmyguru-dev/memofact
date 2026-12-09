@@ -9,6 +9,17 @@ Christopher Volpe, affectionately known as Chris, is being remembered by family 
 
 The tribute described him as a kind, approachable and dependable person whose life was shaped by strong relationships, loyalty and devotion to family.
 
+<script>
+  atOptions = {
+    'key' : 'e908ea8f0f5a87ad144ede57a75770d5',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://otelev.com/22/e908ea8f0f5a87ad144ede57a75770d5"></script>
+
 Although the announcement provided limited biographical details, it offered a heartfelt reflection on the person Christopher was and the memories he leaves behind.
 
 A Life Remembered for Kindness and Friendship
